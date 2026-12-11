@@ -16,9 +16,11 @@
         "systemProxy": "Systemproxy"
       },
       "tooltips": {
+        "clatch": "Geben Sie bei einem lokalen HTTP/SOCKS-Proxy zuerst die IPv4-Adresse des entfernten Proxyservers frei. Clatch kann bei aktivem Schutz TUN- und Fake-IP-Verkehr blockieren.",
         "silentStart": "Die Anwendung wird im Hintergrund gestartet, ohne dass das Programmfenster angezeigt wird."
       },
       "fields": {
+        "clatch": "Clatch-Rechnerschutz öffnen",
         "autoLaunch": "Automatischer Start",
         "silentStart": "Leiser Start"
       },

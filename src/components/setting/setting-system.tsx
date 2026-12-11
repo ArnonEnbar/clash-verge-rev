@@ -4,6 +4,8 @@ import { useTranslation } from 'react-i18next'
 import { Switch, TooltipIcon, switchChangeValue } from '@/components/base'
 import ProxyControlSwitches from '@/components/shared/proxy-control-switches'
 import { useVerge } from '@/hooks/use-verge'
+import { openClatch } from '@/services/cmds'
+import { mutate } from '@/services/mutate'
 
 import { GuardState } from './mods/guard-state'
 import { SettingList, SettingItem } from './mods/setting-comp'
@@ -38,6 +40,17 @@ const SettingSystem = ({ onError }: Props) => {
           onError={onError}
         />
       </Box>
+
+      {import.meta.env.CLATCH_DESKTOP_SUPPORTED && (
+        <SettingItem
+          data-setting-target="settings.sections.system.fields.clatch"
+          label={t('settings.sections.system.fields.clatch')}
+          secondary={t('settings.sections.system.tooltips.clatch')}
+          onClick={async () => {
+            await mutate(openClatch, { id: 'open-clatch' }).catch(() => {})
+          }}
+        />
+      )}
 
       <SettingItem
         data-setting-target="settings.sections.system.fields.autoLaunch"

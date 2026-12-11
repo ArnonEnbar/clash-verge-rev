@@ -254,6 +254,12 @@ const settingsCatalog: readonly SettingEntry[] = [
     'settings.modals.sysproxy.actions.editPac': 'edit pac',
   }),
   ...group(system, {
+    ...(import.meta.env.CLATCH_DESKTOP_SUPPORTED && {
+      'settings.sections.system.fields.clatch': {
+        aliases: 'Clatch WFP firewall allowlist',
+        platforms: ['windows'],
+      },
+    }),
     'settings.sections.system.fields.autoLaunch': 'auto launch ',
     'settings.sections.system.fields.silentStart': 'silent start ',
   }),

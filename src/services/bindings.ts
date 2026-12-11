@@ -17,6 +17,7 @@ export const commands = {
   getEmbeddedServerPort: () =>
     __TAURI_INVOKE<number>('get_embedded_server_port'),
   openAppDir: () => __TAURI_INVOKE<null>('open_app_dir'),
+  openClatch: () => __TAURI_INVOKE<null>('open_clatch'),
   openLogsDir: () => __TAURI_INVOKE<null>('open_logs_dir'),
   openCoreDir: () => __TAURI_INVOKE<null>('open_core_dir'),
   getNetworkInterfaces: () =>

@@ -16,9 +16,11 @@
         "systemProxy": "Proxy do Sistema"
       },
       "tooltips": {
+        "clatch": "Se usar um proxy HTTP/SOCKS local, permita o endereço IPv4 do servidor proxy remoto antes de ativar a proteção. O Clatch pode bloquear o tráfego TUN e Fake-IP.",
         "silentStart": "Inicia o programa em segundo plano sem exibir o painel"
       },
       "fields": {
+        "clatch": "Abrir a proteção do dispositivo no Clatch",
         "autoLaunch": "Iniciar com o Sistema",
         "silentStart": "Início Silencioso"
       },

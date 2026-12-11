@@ -16,9 +16,11 @@
         "systemProxy": "Proksi Sistem"
       },
       "tooltips": {
+        "clatch": "Jika menggunakan proksi HTTP/SOCKS lokal, izinkan alamat IPv4 server proksi jarak jauh sebelum mengaktifkan perlindungan. Clatch dapat memblokir lalu lintas TUN dan Fake-IP.",
         "silentStart": "Mulai program dalam mode latar belakang tanpa menampilkan panel"
       },
       "fields": {
+        "clatch": "Buka perlindungan perangkat Clatch",
         "autoLaunch": "Mulai otomatis",
         "silentStart": "Mulai senyap"
       },

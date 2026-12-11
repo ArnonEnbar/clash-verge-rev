@@ -16,9 +16,11 @@
         "systemProxy": "システムプロキシ"
       },
       "tooltips": {
+        "clatch": "ローカルの HTTP/SOCKS プロキシを使う場合は、保護を有効にする前に接続先プロキシサーバーの IPv4 アドレスを許可してください。Clatch は TUN や Fake-IP の通信を遮断することがあります。",
         "silentStart": "アプリケーションを起動すると、バックグラウンドモードで実行され、アプリケーションパネルは表示されません。"
       },
       "fields": {
+        "clatch": "Clatch のホスト保護を開く",
         "autoLaunch": "自動起動",
         "silentStart": "サイレント起動"
       },

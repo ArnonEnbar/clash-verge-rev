@@ -20,6 +20,22 @@ pub async fn open_app_dir() -> CmdResult<()> {
 
 #[tauri::command]
 #[specta::specta]
+pub async fn open_clatch() -> CmdResult<()> {
+    #[cfg(all(windows, any(target_arch = "x86_64", target_arch = "aarch64")))]
+    {
+        let directory = dirs::app_resources_dir().stringify_err()?.join("clatch");
+        std::process::Command::new(directory.join("clatch-desktop.exe"))
+            .current_dir(directory)
+            .spawn()
+            .stringify_err()?;
+        Ok(())
+    }
+    #[cfg(not(all(windows, any(target_arch = "x86_64", target_arch = "aarch64"))))]
+    Err("Clatch desktop requires Windows x64 or ARM64".into())
+}
+
+#[tauri::command]
+#[specta::specta]
 pub async fn open_core_dir() -> CmdResult<()> {
     let core_dir = tauri::utils::platform::current_exe().stringify_err()?;
     let core_dir = core_dir.parent().ok_or("failed to get core dir")?;

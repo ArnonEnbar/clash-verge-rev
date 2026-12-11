@@ -16,9 +16,11 @@
         "systemProxy": "Sistem Vekil'i"
       },
       "tooltips": {
+        "clatch": "Yerel bir HTTP/SOCKS vekil sunucusu kullanıyorsanız korumayı açmadan önce uzak vekil sunucusunun IPv4 adresini izin listesine ekleyin. Clatch, TUN ve Fake-IP trafiğini engelleyebilir.",
         "silentStart": "Programı paneli görüntülemeden arka plan modunda başlatır"
       },
       "fields": {
+        "clatch": "Clatch cihaz korumasını aç",
         "autoLaunch": "Otomatik Başlat",
         "silentStart": "Sessiz Başlatma"
       },

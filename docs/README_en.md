@@ -29,7 +29,9 @@ A Clash Meta GUI built with <a href="https://github.com/tauri-apps/tauri">Tauri<
 
 ## Install
 
-Visit the [Release page](https://github.com/clash-verge-rev/clash-verge-rev/releases) to download the installer that matches your platform.<br>
+For Clatch host protection on Windows x64 or ARM64, [build this fork](./clatch-integration.md) and open **Settings → System settings → Open Clatch host protection**.
+
+Download standard Clash Verge Rev installers from the [upstream releases](https://github.com/clash-verge-rev/clash-verge-rev/releases).<br>
 We provide packages for Windows (x64/x86), Linux (x64/arm64), and macOS 11+ (Intel/Apple).
 
 #### Choosing a Release Channel

@@ -9,6 +9,7 @@ import AdmZip from 'adm-zip'
 import { HttpsProxyAgent } from 'https-proxy-agent'
 import { extract } from 'tar'
 
+import { prepareClatch } from './clatch-resource.mjs'
 import { resolveServiceRelease } from './service-release.mjs'
 import { log_debug, log_error, log_info, log_success } from './utils.mjs'
 
@@ -729,6 +730,11 @@ const resolveUnSetDnsScript = () =>
   })
 
 const tasks = [
+  {
+    name: 'clatch',
+    func: () => prepareClatch(cwd, RESOURCES_DIR, platform, arch),
+    retry: 1,
+  },
   {
     name: 'verge-mihomo-alpha',
     func: () =>
