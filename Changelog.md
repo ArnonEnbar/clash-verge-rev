@@ -50,6 +50,7 @@
 
 **🖥️ Windows**
 
+- 新增 Windows x64 和 ARM64 的 Clatch 主机防护入口，可在「系统设置」中打开
 - 修复 Windows 普通用户因权限不足无法开启「开机自启」
 
 **🍎 macOS**

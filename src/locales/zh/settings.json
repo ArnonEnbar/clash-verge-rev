@@ -16,9 +16,11 @@
         "systemProxy": "系统代理"
       },
       "tooltips": {
+        "clatch": "使用本地 HTTP/SOCKS 代理时，请先将远端代理节点的 IPv4 地址加入白名单，再启用防护。Clatch 可能会阻断 TUN 和 Fake-IP 流量。",
         "silentStart": "程序启动时以后台模式运行，不显示程序面板"
       },
       "fields": {
+        "clatch": "打开 Clatch 主机防护",
         "autoLaunch": "开机自启",
         "silentStart": "静默启动"
       },

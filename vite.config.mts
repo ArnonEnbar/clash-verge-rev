@@ -39,5 +39,12 @@ export default defineConfig({
   },
   define: {
     OS_PLATFORM: `"${process.platform}"`,
+    'import.meta.env.CLATCH_DESKTOP_SUPPORTED':
+      process.env.TAURI_ENV_TARGET_TRIPLE !== undefined
+        ? /^(x86_64|aarch64)-pc-windows-/.test(
+            process.env.TAURI_ENV_TARGET_TRIPLE,
+          )
+        : process.platform === 'win32' &&
+          ['x64', 'arm64'].includes(process.arch),
   },
 })

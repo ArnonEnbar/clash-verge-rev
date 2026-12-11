@@ -16,9 +16,11 @@
         "systemProxy": "وكيل النظام"
       },
       "tooltips": {
+        "clatch": "عند استخدام وكيل HTTP/SOCKS محلي، أضف عنوان IPv4 لخادم الوكيل البعيد إلى قائمة السماح قبل تفعيل الحماية. قد يحظر Clatch حركة مرور TUN وFake-IP.",
         "silentStart": "بدء البرنامج في الخلفية دون عرض الواجهة"
       },
       "fields": {
+        "clatch": "فتح حماية الجهاز في Clatch",
         "autoLaunch": "تشغيل تلقائي",
         "silentStart": "تشغيل صامت"
       },

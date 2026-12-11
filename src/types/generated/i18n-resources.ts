@@ -1426,6 +1426,7 @@ export interface TranslationResources {
         system: {
           fields: {
             autoLaunch: string
+            clatch: string
             silentStart: string
           }
           notifications: {
@@ -1440,6 +1441,7 @@ export interface TranslationResources {
             tunMode: string
           }
           tooltips: {
+            clatch: string
             silentStart: string
           }
         }

@@ -29,8 +29,10 @@ A Clash Meta GUI based on <a href="https://github.com/tauri-apps/tauri">Tauri</a
 
 ## Install
 
-请到发布页面下载对应的安装包：[Release page](https://github.com/clash-verge-rev/clash-verge-rev/releases)<br>
-Go to the [Release page](https://github.com/clash-verge-rev/clash-verge-rev/releases) to download the corresponding installation package<br>
+需要 Clatch 主机防护时，请[从本 fork 构建 Windows x64 或 ARM64 安装包](./docs/clatch-integration.md)，安装后在「设置 → 系统设置 → 打开 Clatch 主机防护」中管理规则。
+
+下载标准版 Clash Verge Rev 请到[上游发布页](https://github.com/clash-verge-rev/clash-verge-rev/releases)。<br>
+Download standard Clash Verge Rev installers from the [upstream releases](https://github.com/clash-verge-rev/clash-verge-rev/releases).<br>
 Supports Windows (x64/x86), Linux (x64/arm64) and macOS 11+ (intel/apple).
 支持 Windows (x64/x86)、Linux (x64/arm64) 和 macOS 11+ (intel/apple)。
 

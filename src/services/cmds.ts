@@ -322,6 +322,10 @@ export async function openLogsDir() {
   return commands.openLogsDir().catch((err) => showNotice.error(err))
 }
 
+export async function openClatch() {
+  return commands.openClatch()
+}
+
 export async function syncRuntimeProviders() {
   return commands.syncRuntimeProviders().catch((err) => {
     console.warn('failed to queue the provider cache sync', err)

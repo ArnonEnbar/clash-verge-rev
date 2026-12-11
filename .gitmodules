@@ -1,0 +1,4 @@
+[submodule "third_party/clatch"]
+	path = third_party/clatch
+	url = https://github.com/3Craft/Clatch.git
+	branch = main
